@@ -8,10 +8,11 @@ How to check it, also without believing the domain: [docs/verify.md](https://git
 
 | Instance | Domain | CID | Built from | Published (UTC) | What the domain points at |
 |---|---|---|---|---|---|
-| `le-space-kontakte` | [kontakte.le-space.de](https://kontakte.le-space.de) | `bafybeihjtlnqunjx2pz2qjauosc7edkp2f65y3eppkblphvcvsgm52wadi` | [42561e7](https://github.com/Le-Space/kontakte/commit/42561e700270c756c4df8fd331c01b18559dc9e1) | [2026-12-27 19:21](https://github.com/Le-Space/kontakte/actions/runs/52158173944) | [ask](https://dns.google/query?name=_dnslink.kontakte.le-space.de&type=TXT) |
+| `le-space-kontakte` | [kontakte.le-space.de](https://kontakte.le-space.de) | `bafybeicbnzv6uqkqff4arm36mmzfdgsz3bfwkjxdjaflzfq2pvtagthxw4` | [94e2736](https://github.com/Le-Space/kontakte/commit/94e27363ab153a1586d9a65e9c22ab7588c6807f) | [2026-12-28 12:18](https://github.com/Le-Space/kontakte/actions/runs/52292361164) | [ask](https://dns.google/query?name=_dnslink.kontakte.le-space.de&type=TXT) |
 
 ## Before
 
 | Instance | Domain | CID | Built from | Published (UTC) | What the domain points at |
 |---|---|---|---|---|---|
+| `le-space-kontakte` | [kontakte.le-space.de](https://kontakte.le-space.de) | `bafybeihjtlnqunjx2pz2qjauosc7edkp2f65y3eppkblphvcvsgm52wadi` | [42561e7](https://github.com/Le-Space/kontakte/commit/42561e700270c756c4df8fd331c01b18559dc9e1) | [2026-12-27 19:21](https://github.com/Le-Space/kontakte/actions/runs/52158173944) | [ask](https://dns.google/query?name=_dnslink.kontakte.le-space.de&type=TXT) |
 | `le-space-kontakte` | [kontakte.le-space.de](https://kontakte.le-space.de) | `bafybeidydufsicesrx5hq3xubyqixv3ppbmndcou3qg5wtv75swuilu4ee` | [3887182](https://github.com/Le-Space/kontakte/commit/3887182a1c9ee62d0fc4a20df96f78f6efdfd430) | [2026-12-27 12:00](https://github.com/Le-Space/kontakte/actions/runs/52104484353) | [ask](https://dns.google/query?name=_dnslink.kontakte.le-space.de&type=TXT) |
