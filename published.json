@@ -2,6 +2,14 @@
 	{
 		"app": "le-space-kontakte",
 		"domain": "kontakte.le-space.de",
+		"cid": "bafybeih52lmk6ayi4x6rc44z3se6c45cjos4uopgzh4jtdjatq6nyxvqry",
+		"commit": "7ca1709980f9f6704497f09f01bda87893a95711",
+		"run": "https://github.com/Le-Space/kontakte/actions/runs/52993192615",
+		"at": "2026-12-31T15:51:09Z"
+	},
+	{
+		"app": "le-space-kontakte",
+		"domain": "kontakte.le-space.de",
 		"cid": "bafybeicytyvd3nnxbwkvg2t2yeyj7mocblvln2v7ddcf34cppxsdbzcgjm",
 		"commit": "540fcbaae14338a3ee96cce299924b7e9ea7371d",
 		"run": "https://github.com/Le-Space/kontakte/actions/runs/52867277441",
